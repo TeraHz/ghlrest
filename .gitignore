@@ -1,0 +1,32 @@
+# Python Virtual Environment
+bin/
+include/
+lib/
+pyvenv.cfg
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and Editor Files
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary Script Files & WebSocket Logs
+bin/websocket_logs/
+src/websocket_logs/
+parsed_out.txt
+search_lports.py
+search_digin.py
+search_ranges.py
+search_terms.py
+search_raw_terms.py
+parse_logs.py
+
+# Local Configuration
+config.json
